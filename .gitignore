@@ -1,4 +1,5 @@
 # Build output
+/AnnoyingClock
 /FloatingClock
 *.app
 .DS_Store
