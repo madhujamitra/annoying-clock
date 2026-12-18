@@ -1,0 +1,4 @@
+# Build output
+/FloatingClock
+*.app
+.DS_Store
